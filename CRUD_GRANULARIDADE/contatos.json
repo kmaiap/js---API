@@ -1,0 +1,20 @@
+{
+    "alunos": [
+        {
+            "nome": "Maria Silva",
+            "telefone": "123456789"
+        },
+        {
+            "nome": "Carlos Pereira",
+            "telefone": "987654321"
+
+        }
+    ],
+    "professores": [
+        {
+            "nome": "Jorge Carneiro",
+            "telefone": "199999999"
+        }
+    ]
+
+}
